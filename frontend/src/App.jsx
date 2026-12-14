@@ -3,13 +3,13 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
-import TestScreen from './testComponents/testScreen'
+import DefaultScreen from './testComponents/DefaultScreen'
 
 
 function App() {
   return (
     <>
-      <TestScreen />
+      <DefaultScreen />
     </>
   )
 }
