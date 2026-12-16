@@ -1,7 +1,7 @@
 const item = {
     id: "001",
     name: "Coffee beans",
-    quantity: 100
+    quantity: 300
 };
 
 console.log(item);
