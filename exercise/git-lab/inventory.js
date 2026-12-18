@@ -1,6 +1,6 @@
 const item = {
     id: "001",
-    name: "Coffee beans",
+    name: "Apple",
     quantity: 500
 };
 
